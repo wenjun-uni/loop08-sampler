@@ -2,7 +2,7 @@
 
 ![LOOP 08](showcase/cover.svg)
 
-[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/loop08-sampler/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni.github.io/wenjun-uni/demo/loop08-sampler/)** · [Releases](https://github.com/wenjun-uni/loop08-sampler/releases)
+[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/loop08-sampler/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/loop08-sampler/)** · [Releases](https://github.com/wenjun-uni/loop08-sampler/releases)
 
 Load your own short clips into eight pads, arrange a 16-step grid and export one loop as WAV. The sampler starts empty and runs in the browser.
 

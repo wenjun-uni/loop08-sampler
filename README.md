@@ -2,7 +2,7 @@
 
 ![LOOP 08](showcase/cover.svg)
 
-[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/loop08-sampler/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/loop08-sampler/)** · [发布版本](https://github.com/wenjun-uni/loop08-sampler/releases)
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/loop08-sampler/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/loop08-sampler/)** · [发布版本](https://github.com/wenjun-uni/loop08-sampler/releases)
 
 一台在浏览器里运行的八键音视频采样器。把自己录制的声音或带音轨的短视频放上采样垫，用 16 步网格编排、叠录，再导出一个循环。两个原始版本共用同一套界面和采样逻辑，公开版从空白采样垫开始。
 
