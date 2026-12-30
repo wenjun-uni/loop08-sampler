@@ -1,6 +1,12 @@
 # LOOP / 08
 
+![LOOP 08](showcase/cover.svg)
+
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/loop08-sampler/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/loop08-sampler/)** · [发布版本](https://github.com/wenjun-uni/loop08-sampler/releases)
+
 一台在浏览器里运行的八键音视频采样器。把自己录制的声音或带音轨的短视频放上采样垫，用 16 步网格编排、叠录，再导出一个循环。两个原始版本共用同一套界面和采样逻辑，公开版从空白采样垫开始。
+
+![LOOP 08 · 示例画面](showcase/preview.png)
 
 ## 直接运行
 
@@ -18,3 +24,11 @@
 ## 手动验收
 
 用自录的一次轻敲声试验。导入后应出现波形，点亮格子后可听到循环。导出 WAV 再打开，确认能播放。切换到其他标签时，循环会自动暂停。
+
+## 相关项目
+
+[SOMEDAY](https://github.com/wenjun-uni/someday-winter-post) · [Bilingual Caption Player](https://github.com/wenjun-uni/bilingual-caption-player) · [作品目录](https://github.com/wenjun-uni/wenjun-uni)
+
+## 许可范围
+
+本项目的原创代码采用 [MIT 许可](LICENSE)。上游代码、第三方数据、素材和商标分别遵循原有条款。
